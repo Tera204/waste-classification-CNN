@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 虛擬環境
+.venv/
+venv/
+
+# 預測結果輸出（main.py）
+runs/
+
+# 資料集（train.py 會自動下載）
+data/
+dataset-resized/
+*.zip
+
+# 訓練時產生的圖表
+fig*.png
+*_confusion.png
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# 編輯器與系統檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
